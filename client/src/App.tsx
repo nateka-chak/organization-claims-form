@@ -9,6 +9,7 @@ import ConflictFormAdmin from "./pages/ConflictFormAdmin";
 import LoginPage from "./pages/LoginPage";
 import ConflictLoginPage from "./pages/ConflictLoginPage";
 import BoardIssuesForm from "./pages/BoardIssuesForm";
+import Registrations from "./pages/Registrations";
 
 function App() {
   return (
@@ -24,6 +25,7 @@ function App() {
         <Route path="/conflictform" element={<ChakConflictForm />} />
         <Route path="/conflictform/admin" element={<ConflictFormAdmin />} />
         <Route path="/board-issues" element={<BoardIssuesForm />} />
+        <Route path="/register" element={<Registrations />} />
         {/* Optional: details route for viewing a single claim (you can implement later) */}
         <Route path="*" element={<Navigate to="/dashboard" replace />} />
       </Routes>
